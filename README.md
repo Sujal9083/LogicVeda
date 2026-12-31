@@ -1,2 +1,2 @@
 # LogicVeda
-Code Discussion
+Logic Veda project Generator 
